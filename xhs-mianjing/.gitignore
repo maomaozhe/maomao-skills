@@ -1,0 +1,6 @@
+.xhs_cookie
+data/
+output/
+__pycache__/
+*.pyc
+.venv/
