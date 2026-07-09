@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.nc_profile/
+output/
+data/
